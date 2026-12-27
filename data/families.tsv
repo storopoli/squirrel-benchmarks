@@ -1,0 +1,107 @@
+posterior	family	data_set
+Rate_1_data-Rate_1_model	other	Rate
+Rate_2_data-Rate_2_model	other	Rate
+Rate_3_data-Rate_3_model	other	Rate
+Rate_5_data-Rate_5_model	other	Rate
+arK-arK	other	arK
+arma-arma11	other	arma
+bball_drive_event_0-hmm_drive_0	other	bball_drive_event_0
+bball_drive_event_1-hmm_drive_1	other	bball_drive_event_1
+diamonds-diamonds	linear regression	diamonds
+dogs-dogs	other	dogs
+dogs-dogs_hierarchical	other	dogs
+earnings-earn_height	linear regression	earnings
+earnings-log10earn_height	linear regression	earnings
+earnings-logearn_height	linear regression	earnings
+earnings-logearn_height_male	linear regression	earnings
+earnings-logearn_interaction	linear regression	earnings
+earnings-logearn_interaction_z	linear regression	earnings
+earnings-logearn_logheight_male	linear regression	earnings
+eight_schools-eight_schools_noncentered	hierarchical	eight_schools
+garch-garch11	other	garch
+gp_pois_regr-gp_pois_regr	other	gp_pois_regr
+gp_pois_regr-gp_regr	other	gp_pois_regr
+hmm_example-hmm_example	other	hmm_example
+hudson_lynx_hare-lotka_volterra	other	hudson_lynx_hare
+kidiq-kidscore_interaction	linear regression	kidiq
+kidiq-kidscore_momhs	linear regression	kidiq
+kidiq-kidscore_momhsiq	linear regression	kidiq
+kidiq-kidscore_momiq	linear regression	kidiq
+kidiq_with_mom_work-kidscore_interaction_c	linear regression	kidiq
+kidiq_with_mom_work-kidscore_interaction_c2	linear regression	kidiq
+kidiq_with_mom_work-kidscore_interaction_z	linear regression	kidiq
+kidiq_with_mom_work-kidscore_mom_work	linear regression	kidiq
+kilpisjarvi_mod-kilpisjarvi	linear regression	kilpisjarvi_mod
+low_dim_gauss_mix-low_dim_gauss_mix	other	low_dim_gauss_mix
+mcycle_gp-accel_gp	other	mcycle
+mesquite-logmesquite	linear regression	mesquite
+mesquite-logmesquite_logva	linear regression	mesquite
+mesquite-logmesquite_logvas	linear regression	mesquite
+mesquite-logmesquite_logvash	linear regression	mesquite
+mesquite-logmesquite_logvolume	linear regression	mesquite
+mesquite-mesquite	linear regression	mesquite
+nes1972-nes	linear regression	nes
+nes1976-nes	linear regression	nes
+nes1980-nes	linear regression	nes
+nes1984-nes	linear regression	nes
+nes1988-nes	linear regression	nes
+nes1992-nes	linear regression	nes
+nes1996-nes	linear regression	nes
+nes2000-nes	linear regression	nes
+nes_logit_data-nes_logit_model	other	nes
+one_comp_mm_elim_abs-one_comp_mm_elim_abs	other	one_comp_mm_elim_abs
+radon_all-radon_pooled	linear regression	radon
+radon_mn-radon_pooled	linear regression	radon
+sblrc-blr	linear regression	sblr
+sblri-blr	linear regression	sblr
+wells_data-wells_dist	other	wells
+wells_data-wells_dist100_model	other	wells
+seeds_data-seeds_model	hierarchical	seeds
+seeds_data-seeds_centered_model	hierarchical	seeds
+rats_data-rats_model	hierarchical	rats
+surgical_data-surgical_model	hierarchical	surgical
+GLMM_Poisson_data-GLMM_Poisson_model	hierarchical	GLMM_Poisson
+GLM_Binomial_data-GLM_Binomial_model	other	GLM_Binomial
+dugongs_data-dugongs_model	other	dugongs
+radon_mn-radon_hierarchical_intercept_noncentered	hierarchical	radon
+radon_mn-radon_variable_intercept_centered	hierarchical	radon
+irt_2pl-irt_2pl	hierarchical	irt_2pl
+radon_mn-radon_partially_pooled_centered	hierarchical	radon
+radon_mn-radon_variable_intercept_slope_noncentered	hierarchical	radon
+radon_mn-radon_variable_slope_noncentered	hierarchical	radon
+GLMM_data-GLMM1_model	hierarchical	GLMM
+seeds_data-seeds_stanified_model	hierarchical	seeds
+eight_schools-eight_schools_centered	hierarchical	eight_schools
+pilots-pilots	hierarchical	pilots
+sesame_data-sesame_one_pred_a	linear regression	sesame
+Rate_4_data-Rate_4_model	other	Rate
+GLM_Poisson_Data-GLM_Poisson_model	other	GLM_Poisson
+M0_data-M0_model	other	M0
+loss_curves-losscurve_sislob	hierarchical	loss_curves
+Mt_data-Mt_model	other	Mt
+wells_data-wells_interaction_c_model	other	wells
+wells_data-wells_dae_c_model	other	wells
+wells_data-wells_dae_inter_model	other	wells
+radon_mn-radon_county_intercept	linear regression	radon
+wells_data-wells_dist100ars_model	other	wells
+normal_2-normal_mixture	other	normal_2
+dogs-dogs_log	other	dogs
+wells_data-wells_interaction_model	other	wells
+wells_data-wells_dae_model	other	wells
+Mb_data-Mb_model	other	Mb
+wells_data-wells_daae_c_model	other	wells
+radon_mn-radon_partially_pooled_noncentered	hierarchical	radon
+radon_mn-radon_variable_intercept_noncentered	hierarchical	radon
+bones_data-bones_model	other	bones
+radon_mn-radon_hierarchical_intercept_centered	hierarchical	radon
+Survey_data-Survey_model	other	Survey
+radon_mn-radon_variable_slope_centered	hierarchical	radon
+Mtbh_data-Mtbh_model	hierarchical	Mtbh
+dogs-dogs_nonhierarchical	hierarchical	dogs
+radon_mn-radon_variable_intercept_slope_centered	hierarchical	radon
+low_dim_gauss_mix_collapse-low_dim_gauss_mix_collapse	other	low_dim_gauss_mix_collapse
+three_docs1200-ldaK2	other	three_docs1200
+butterfly-multi_occupancy	hierarchical	butterfly
+soil_carbon-soil_incubation	other	soil_carbon
+mcycle_splines-accel_splines	hierarchical	mcycle
+sir-sir	other	sir

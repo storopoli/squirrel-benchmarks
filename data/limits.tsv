@@ -1,0 +1,28 @@
+case	coordinate	level	gain_always	gain_rule	corrected_percent	rejected_far_percent	largest_error_rule
+t distribution, 1 df	x	0.05	0	0.744026	26.0	1.0	4.42
+t distribution, 1 df	x	0.50	0	1.05588	24.0	4.0	2.8
+t distribution, 1 df	x	0.95	0	0.861007	26.0	3.5	4.11
+t distribution, 2 df	x	0.05	2.02234e-24	1.22862	65.0	0.0	3.04
+t distribution, 2 df	x	0.50	2.94343e-19	1.52612	70.0	0.0	3.15
+t distribution, 2 df	x	0.95	3.72918e-18	1.30513	68.0	0.0	2.67
+t distribution, 3 df	x	0.05	1.72796	3.038	98.0	0.0	3.03
+t distribution, 3 df	x	0.50	2.81459	4.70088	98.0	0.0	1.78
+t distribution, 3 df	x	0.95	0.354223	2.76244	97.5	0.0	2.1
+t distribution, 5 df	x	0.05	7.40438	7.40438	100.0	0.0	1.25
+t distribution, 5 df	x	0.50	11.5248	11.5248	100.0	0.0	0.95
+t distribution, 5 df	x	0.95	7.79233	7.79233	100.0	0.0	1.25
+t distribution, 10 df	x	0.05	51.6899	51.6899	100.0	0.0	0.49
+t distribution, 10 df	x	0.50	83.5905	83.5905	100.0	0.0	0.396
+t distribution, 10 df	x	0.95	49.2948	49.2948	100.0	0.0	0.401
+eight schools, centred	mu	0.05	0.00791317	5.2825	89.5	0.0	1.75
+eight schools, centred	mu	0.50	0.00268134	3.11646	85.0	0.0	2.94
+eight schools, centred	mu	0.95	0.0595624	4.7838	90.5	0.0	1.85
+eight schools, centred	log tau	0.05	0.00874057	0.950673	35.0	0.0	2.69
+eight schools, centred	log tau	0.50	0.0348344	0.990641	63.0	0.0	2.73
+eight schools, centred	log tau	0.95	0.147381	1.4648	78.5	0.0	2.92
+eight schools, non-centred	mu	0.05	30.8347	30.8347	100.0	0.0	0.486
+eight schools, non-centred	mu	0.50	72.5991	72.5991	100.0	0.0	0.324
+eight schools, non-centred	mu	0.95	94.4286	94.4286	100.0	0.0	0.247
+eight schools, non-centred	log tau	0.05	1.68834	1.71345	98.5	0.0	2.15
+eight schools, non-centred	log tau	0.50	2.73157	2.73157	100.0	0.0	1.97
+eight schools, non-centred	log tau	0.95	1.77054	1.92347	93.0	0.0	2.71

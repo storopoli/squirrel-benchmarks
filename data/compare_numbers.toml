@@ -1,0 +1,17 @@
+common = 61
+stan_median = 30577.319
+turing_median = 31855.776
+ratio_median = 0.97754829
+ratio_min = 0.59491292
+ratio_max = 1.3868545
+log_correlation = 0.99902292
+outlier_plain_error = 0.0033045186
+outlier_plain_z = 1.0675986
+outlier_corrected_error = 3.0523102e-05
+outlier_corrected_z = 0.91418156
+rats_plain = 0.95
+rats_plain_se = 0.0011446643
+rats_corrected = 0.94490683
+rats_corrected_se = 0.00018409862
+rats_turing = 0.94405
+rats_turing_se = 0.0014326549
